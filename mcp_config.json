@@ -1,0 +1,9 @@
+{
+  "bookshop": {
+    "transport": "stdio",
+    "command": "{python}",
+    "args": ["-m", "mcp_server.server"],
+    "cwd": "{project_dir}",
+    "pass_env": ["TAVILY_API_KEY"]
+  }
+}
